@@ -1,0 +1,467 @@
+country,therapeutic_area,total_resolved_trials,completed_trials,stopped_trials,accrual_failed_trials,completion_rate_pct,accrual_failure_rate_pct,median_trial_pts_per_site_month,median_trial_duration_months
+Austria,Other,383,283.0,100.0,13.0,73.89,3.39,0.102,31.0
+China,Oncology,1201,917.0,284.0,75.0,76.35,6.24,0.833,33.0
+Taiwan,Other,420,333.0,87.0,11.0,79.29,2.62,0.129,29.5
+Switzerland,Oncology,235,151.0,84.0,20.0,64.26,8.51,0.081,47.0
+United States,Other,6403,4747.0,1656.0,459.0,74.14,7.17,0.382,24.0
+Slovenia,Other,36,33.0,3.0,2.0,91.67,5.56,0.075,32.0
+Lithuania,Oncology,34,26.0,8.0,1.0,76.47,2.94,0.08,41.5
+Greece,Other,244,191.0,53.0,10.0,78.28,4.1,0.096,32.0
+Japan,Other,718,597.0,121.0,15.0,83.15,2.09,0.13,26.0
+Belgium,Other,688,504.0,184.0,34.0,73.26,4.94,0.103,32.0
+Israel,Oncology,284,209.0,75.0,11.0,73.59,3.87,0.078,43.0
+China,Neurology,59,45.0,14.0,2.0,76.27,3.39,0.213,33.0
+United States,Respiratory,440,335.0,105.0,31.0,76.14,7.05,0.304,23.0
+Norway,Other,174,139.0,35.0,6.0,79.89,3.45,0.128,32.0
+Japan,Respiratory,55,39.0,16.0,0.0,70.91,0.0,0.118,26.0
+Belgium,Respiratory,119,95.0,24.0,1.0,79.83,0.84,0.16,23.0
+Switzerland,Neurology,43,26.0,17.0,2.0,60.47,4.65,0.11,36.0
+Lithuania,Neurology,15,9.0,6.0,0.0,60.0,0.0,0.111,38.0
+Taiwan,Respiratory,44,28.0,16.0,0.0,63.64,0.0,0.088,30.0
+South Africa,Immunology / Inflammation,109,84.0,25.0,0.0,77.06,0.0,0.093,32.0
+Thailand,Immunology / Inflammation,43,30.0,13.0,2.0,69.77,4.65,0.082,29.0
+Iran,Other,67,65.0,2.0,0.0,97.01,0.0,6.938,10.0
+Austria,Respiratory,39,29.0,10.0,2.0,74.36,5.13,0.142,30.0
+Serbia,Cardiology,25,18.0,7.0,1.0,72.0,4.0,0.15,35.0
+Turkey (Türkiye),Infectious Disease,68,56.0,12.0,4.0,82.35,5.88,0.429,19.0
+Greece,Respiratory,39,26.0,13.0,1.0,66.67,2.56,0.115,28.0
+Israel,Neurology,65,42.0,23.0,0.0,64.62,0.0,0.115,39.0
+Norway,Respiratory,18,14.0,4.0,0.0,77.78,0.0,0.106,28.0
+Latvia,Oncology,27,21.0,6.0,0.0,77.78,0.0,0.084,39.0
+Germany,Psychiatry,23,17.0,6.0,1.0,73.91,4.35,0.155,33.0
+Colombia,Cardiology,21,17.0,4.0,0.0,80.95,0.0,0.182,44.0
+Saudi Arabia,Oncology,15,11.0,4.0,1.0,73.33,6.67,0.163,39.0
+Austria,Endocrinology / Metabolic,45,39.0,6.0,0.0,86.67,0.0,0.343,18.0
+Australia,Neurology,147,85.0,62.0,6.0,57.82,4.08,0.135,35.0
+Australia,Oncology,587,401.0,186.0,24.0,68.31,4.09,0.083,39.0
+Belgium,Endocrinology / Metabolic,60,46.0,14.0,1.0,76.67,1.67,0.129,33.0
+United States,Endocrinology / Metabolic,593,491.0,102.0,24.0,82.8,4.05,0.443,22.0
+South Africa,Infectious Disease,228,188.0,40.0,8.0,82.46,3.51,0.808,25.5
+Ukraine,Neurology,46,36.0,10.0,1.0,78.26,2.17,0.101,47.5
+Bulgaria,Cardiology,52,43.0,9.0,1.0,82.69,1.92,0.192,33.5
+Ukraine,Oncology,134,96.0,38.0,3.0,71.64,2.24,0.088,39.0
+Turkey (Türkiye),Immunology / Inflammation,103,77.0,26.0,1.0,74.76,0.97,0.062,32.0
+Pakistan,Other,85,83.0,2.0,1.0,97.65,1.18,10.0,7.0
+Egypt,Oncology,57,54.0,3.0,2.0,94.74,3.51,2.6,22.0
+Bangladesh,Other,50,48.0,2.0,0.0,96.0,0.0,10.5,12.0
+Slovenia,Endocrinology / Metabolic,16,14.0,2.0,0.0,87.5,0.0,0.333,27.5
+Ireland,Neurology,23,13.0,10.0,1.0,56.52,4.35,0.174,25.0
+Taiwan,Endocrinology / Metabolic,52,44.0,8.0,1.0,84.62,1.92,0.381,24.0
+Thailand,Infectious Disease,97,82.0,15.0,2.0,84.54,2.06,0.4,28.0
+Croatia,Cardiology,18,12.0,6.0,1.0,66.67,5.56,0.081,57.0
+Bosnia and Herzegovina,Other,17,11.0,6.0,3.0,64.71,17.65,0.102,28.0
+Egypt,Neurology,20,20.0,0.0,0.0,100.0,0.0,5.25,19.0
+Ireland,Oncology,97,78.0,19.0,5.0,80.41,5.15,0.081,42.0
+Brazil,Psychiatry,17,11.0,6.0,1.0,64.71,5.88,0.203,35.0
+Japan,Endocrinology / Metabolic,93,88.0,5.0,0.0,94.62,0.0,0.431,20.0
+Greece,Endocrinology / Metabolic,39,38.0,1.0,0.0,97.44,0.0,0.246,24.0
+Norway,Endocrinology / Metabolic,21,18.0,3.0,1.0,85.71,4.76,0.275,23.0
+Israel,Infectious Disease,73,56.0,17.0,3.0,76.71,4.11,0.274,18.0
+Peru,Other,64,45.0,19.0,5.0,70.31,7.81,0.154,33.0
+France,Endocrinology / Metabolic,84,71.0,13.0,2.0,84.52,2.38,0.225,28.0
+Argentina,Other,295,231.0,64.0,12.0,78.31,4.07,0.112,34.0
+Ireland,Immunology / Inflammation,47,36.0,11.0,0.0,76.6,0.0,0.081,37.0
+Turkey (Türkiye),Oncology,202,161.0,41.0,4.0,79.7,1.98,0.083,41.5
+Czechia,Respiratory,65,49.0,16.0,0.0,75.38,0.0,0.146,25.0
+Australia,Immunology / Inflammation,237,183.0,54.0,3.0,77.22,1.27,0.109,28.0
+Ukraine,Immunology / Inflammation,196,160.0,36.0,2.0,81.63,1.02,0.086,29.0
+Portugal,Other,190,151.0,39.0,4.0,79.47,2.11,0.101,32.0
+China,Infectious Disease,183,154.0,29.0,9.0,84.15,4.92,2.833,14.0
+Latvia,Infectious Disease,22,19.0,3.0,1.0,86.36,4.55,0.286,18.0
+Singapore,Cardiology,31,22.0,9.0,2.0,70.97,6.45,0.224,42.0
+Czechia,Other,508,414.0,94.0,10.0,81.5,1.97,0.131,28.0
+Argentina,Respiratory,70,47.0,23.0,2.0,67.14,2.86,0.12,25.5
+Switzerland,Infectious Disease,53,41.0,12.0,4.0,77.36,7.55,0.528,20.0
+Italy,Endocrinology / Metabolic,98,83.0,15.0,2.0,84.69,2.04,0.245,27.0
+India,Cardiology,29,26.0,3.0,0.0,89.66,0.0,0.218,38.0
+New Zealand,Cardiology,31,23.0,8.0,1.0,74.19,3.23,0.182,37.0
+Mexico,Endocrinology / Metabolic,89,75.0,14.0,1.0,84.27,1.12,0.373,22.0
+Lithuania,Infectious Disease,15,12.0,3.0,1.0,80.0,6.67,0.082,28.0
+Egypt,Immunology / Inflammation,25,21.0,4.0,0.0,84.0,0.0,2.837,23.0
+Finland,Endocrinology / Metabolic,26,22.0,4.0,0.0,84.62,0.0,0.298,21.5
+Malaysia,Cardiology,16,14.0,2.0,0.0,87.5,0.0,0.309,42.5
+Turkey (Türkiye),Neurology,40,25.0,15.0,1.0,62.5,2.5,0.104,38.0
+Portugal,Respiratory,24,21.0,3.0,1.0,87.5,4.17,0.103,28.0
+Australia,Other,787,586.0,201.0,24.0,74.46,3.05,0.115,30.0
+Argentina,Immunology / Inflammation,178,139.0,39.0,2.0,78.09,1.12,0.085,32.0
+Egypt,Other,555,531.0,24.0,2.0,95.68,0.36,5.75,12.0
+Portugal,Immunology / Inflammation,70,49.0,21.0,0.0,70.0,0.0,0.056,34.5
+Ukraine,Other,246,196.0,50.0,7.0,79.67,2.85,0.14,26.0
+Italy,Infectious Disease,145,105.0,40.0,3.0,72.41,2.07,0.295,18.0
+Czechia,Immunology / Inflammation,289,230.0,59.0,4.0,79.58,1.38,0.133,26.0
+Peru,Immunology / Inflammation,33,26.0,7.0,1.0,78.79,3.03,0.124,31.0
+Netherlands,Cardiology,121,92.0,29.0,7.0,76.03,5.79,0.253,29.0
+China,Endocrinology / Metabolic,96,89.0,7.0,0.0,92.71,0.0,0.814,21.0
+Australia,Respiratory,131,102.0,29.0,3.0,77.86,2.29,0.155,25.0
+Brazil,Cardiology,82,64.0,18.0,3.0,78.05,3.66,0.28,37.5
+Bulgaria,Psychiatry,49,37.0,12.0,2.0,75.51,4.08,0.199,31.0
+Finland,Infectious Disease,21,18.0,3.0,1.0,85.71,4.76,0.979,20.0
+Mexico,Infectious Disease,126,96.0,30.0,7.0,76.19,5.56,0.72,16.5
+France,Infectious Disease,219,159.0,60.0,12.0,72.6,5.48,0.346,19.0
+Nigeria,Other,19,13.0,6.0,1.0,68.42,5.26,2.133,20.0
+Ireland,Respiratory,35,30.0,5.0,0.0,85.71,0.0,0.156,25.0
+Latvia,Endocrinology / Metabolic,19,12.0,7.0,0.0,63.16,0.0,0.231,24.0
+Switzerland,Endocrinology / Metabolic,21,14.0,7.0,1.0,66.67,4.76,0.231,23.0
+Ireland,Other,105,80.0,25.0,5.0,76.19,4.76,0.095,38.0
+Israel,Endocrinology / Metabolic,67,55.0,12.0,0.0,82.09,0.0,0.221,26.0
+Ukraine,Respiratory,32,24.0,8.0,0.0,75.0,0.0,0.097,23.0
+Puerto Rico,Cardiology,16,10.0,6.0,2.0,62.5,12.5,0.149,37.5
+Burkina Faso,Infectious Disease,21,19.0,2.0,0.0,90.48,0.0,7.509,33.0
+Jordan,Other,22,21.0,1.0,0.0,95.45,0.0,0.113,29.5
+Bulgaria,Other,311,254.0,57.0,4.0,81.67,1.29,0.127,28.0
+United Kingdom,Infectious Disease,242,195.0,47.0,7.0,80.58,2.89,0.459,18.0
+Brazil,Oncology,265,199.0,66.0,7.0,75.09,2.64,0.085,41.0
+Netherlands,Neurology,123,85.0,38.0,2.0,69.11,1.63,0.163,33.0
+Russia,Infectious Disease,166,152.0,14.0,1.0,91.57,0.6,1.299,11.0
+South Korea,Infectious Disease,136,106.0,30.0,5.0,77.94,3.68,0.498,15.0
+Sweden,Infectious Disease,40,33.0,7.0,1.0,82.5,2.5,0.416,17.5
+Australia,Psychiatry,18,13.0,5.0,1.0,72.22,5.56,0.203,30.5
+Estonia,Respiratory,16,13.0,3.0,1.0,81.25,6.25,0.397,19.5
+Netherlands,Oncology,386,275.0,111.0,18.0,71.24,4.66,0.093,40.0
+Tunisia,Other,30,24.0,6.0,0.0,80.0,0.0,0.174,21.0
+Hong Kong,Infectious Disease,44,34.0,10.0,1.0,77.27,2.27,0.168,20.5
+Serbia,Endocrinology / Metabolic,33,28.0,5.0,1.0,84.85,3.03,0.367,24.0
+Croatia,Other,74,59.0,15.0,5.0,79.73,6.76,0.091,29.5
+Bulgaria,Respiratory,43,34.0,9.0,0.0,79.07,0.0,0.167,23.0
+Colombia,Endocrinology / Metabolic,20,13.0,7.0,0.0,65.0,0.0,0.157,33.0
+Estonia,Other,99,79.0,20.0,4.0,79.8,4.04,0.184,26.0
+Puerto Rico,Neurology,32,18.0,14.0,1.0,56.25,3.13,0.15,36.5
+Ukraine,Psychiatry,45,36.0,9.0,0.0,80.0,0.0,0.199,32.0
+Brazil,Neurology,35,23.0,12.0,2.0,65.71,5.71,0.11,38.0
+Puerto Rico,Oncology,65,52.0,13.0,2.0,80.0,3.08,0.048,42.0
+Dominican Republic,Other,24,20.0,4.0,1.0,83.33,4.17,6.0,14.0
+Philippines,Oncology,32,23.0,9.0,2.0,71.88,6.25,0.076,39.0
+Canada,Neurology,222,134.0,88.0,12.0,60.36,5.41,0.14,35.0
+Sweden,Other,327,262.0,65.0,16.0,80.12,4.89,0.135,30.0
+Spain,Oncology,1008,695.0,313.0,55.0,68.95,5.46,0.084,39.0
+United Kingdom,Respiratory,196,150.0,46.0,6.0,76.53,3.06,0.185,23.0
+South Korea,Other,735,610.0,125.0,16.0,82.99,2.18,0.176,26.0
+United Kingdom,Other,1323,975.0,348.0,53.0,73.7,4.01,0.113,31.0
+Russia,Other,516,431.0,85.0,19.0,83.53,3.68,0.14,27.0
+Poland,Oncology,460,351.0,109.0,17.0,76.3,3.7,0.081,40.0
+Canada,Oncology,699,490.0,209.0,39.0,70.1,5.58,0.088,40.0
+Spain,Neurology,232,150.0,82.0,6.0,64.66,2.59,0.144,32.0
+Georgia,Neurology,19,18.0,1.0,0.0,94.74,0.0,0.164,40.0
+France,Psychiatry,29,18.0,11.0,2.0,62.07,6.9,0.19,35.0
+Bulgaria,Infectious Disease,64,52.0,12.0,4.0,81.25,6.25,0.286,19.0
+Italy,Psychiatry,18,12.0,6.0,0.0,66.67,0.0,0.135,36.0
+Thailand,Cardiology,16,14.0,2.0,0.0,87.5,0.0,0.07,57.0
+Serbia,Immunology / Inflammation,133,99.0,34.0,0.0,74.44,0.0,0.077,32.0
+Romania,Oncology,146,111.0,35.0,5.0,76.03,3.42,0.084,42.5
+Hong Kong,Other,131,104.0,27.0,6.0,79.39,4.58,0.123,35.0
+South Korea,Respiratory,73,51.0,22.0,1.0,69.86,1.37,0.13,27.0
+Hungary,Oncology,259,195.0,64.0,5.0,75.29,1.93,0.08,37.0
+Colombia,Immunology / Inflammation,83,62.0,21.0,0.0,74.7,0.0,0.072,34.0
+Russia,Respiratory,50,40.0,10.0,1.0,80.0,2.0,0.211,24.0
+Hungary,Neurology,75,54.0,21.0,3.0,72.0,4.0,0.101,38.0
+Lebanon,Oncology,22,18.0,4.0,0.0,81.82,0.0,0.097,42.0
+Georgia,Oncology,48,32.0,16.0,1.0,66.67,2.08,0.097,30.0
+Sweden,Respiratory,48,37.0,11.0,0.0,77.08,0.0,0.129,24.5
+Vietnam,Oncology,24,19.0,5.0,0.0,79.17,0.0,0.096,39.5
+Poland,Neurology,171,116.0,55.0,4.0,67.84,2.34,0.139,33.0
+South Africa,Cardiology,27,23.0,4.0,1.0,85.19,3.7,0.182,50.0
+Guatemala,Immunology / Inflammation,16,10.0,6.0,0.0,62.5,0.0,0.137,26.5
+Estonia,Infectious Disease,25,20.0,5.0,1.0,80.0,4.0,0.309,18.0
+Romania,Neurology,28,19.0,9.0,0.0,67.86,0.0,0.086,48.0
+France,Other,1464,1097.0,367.0,68.0,74.93,4.64,0.133,33.0
+Italy,Other,1126,835.0,291.0,57.0,74.16,5.06,0.105,32.0
+South Africa,Oncology,59,48.0,11.0,1.0,81.36,1.69,0.085,39.0
+Belarus,Other,29,26.0,3.0,1.0,89.66,3.45,0.343,24.0
+France,Respiratory,126,91.0,35.0,6.0,72.22,4.76,0.141,25.5
+United Kingdom,Psychiatry,30,24.0,6.0,0.0,80.0,0.0,0.148,36.0
+Israel,Immunology / Inflammation,162,118.0,44.0,4.0,72.84,2.47,0.072,35.0
+Spain,Cardiology,137,106.0,31.0,7.0,77.37,5.11,0.169,32.0
+Canada,Cardiology,175,134.0,41.0,10.0,76.57,5.71,0.209,32.0
+Australia,Infectious Disease,117,90.0,27.0,1.0,76.92,0.85,0.357,18.0
+Romania,Cardiology,28,19.0,9.0,0.0,67.86,0.0,0.173,43.5
+Mexico,Other,296,236.0,60.0,16.0,79.73,5.41,0.151,29.5
+Mexico,Respiratory,56,43.0,13.0,0.0,76.79,0.0,0.16,25.0
+Poland,Cardiology,117,95.0,22.0,4.0,81.2,3.42,0.167,32.0
+Switzerland,Immunology / Inflammation,74,52.0,22.0,1.0,70.27,1.35,0.081,32.5
+Finland,Other,177,143.0,34.0,2.0,80.79,1.13,0.173,27.0
+Ukraine,Infectious Disease,66,46.0,20.0,3.0,69.7,4.55,0.28,18.5
+Lithuania,Immunology / Inflammation,69,57.0,12.0,0.0,82.61,0.0,0.082,33.0
+Egypt,Infectious Disease,44,42.0,2.0,0.0,95.45,0.0,8.25,9.0
+China,Immunology / Inflammation,174,150.0,24.0,4.0,86.21,2.3,0.274,28.0
+Argentina,Endocrinology / Metabolic,61,50.0,11.0,0.0,81.97,0.0,0.343,24.0
+Italy,Respiratory,105,75.0,30.0,4.0,71.43,3.81,0.139,25.0
+Thailand,Oncology,106,79.0,27.0,2.0,74.53,1.89,0.086,39.0
+Czechia,Endocrinology / Metabolic,73,65.0,8.0,0.0,89.04,0.0,0.311,21.0
+Portugal,Endocrinology / Metabolic,16,12.0,4.0,0.0,75.0,0.0,0.232,29.5
+Russia,Psychiatry,34,30.0,4.0,0.0,88.24,0.0,0.198,32.0
+Hungary,Cardiology,86,69.0,17.0,3.0,80.23,3.49,0.191,33.5
+Latvia,Immunology / Inflammation,86,67.0,19.0,1.0,77.91,1.16,0.162,26.0
+Finland,Respiratory,33,27.0,6.0,0.0,81.82,0.0,0.333,22.0
+South Korea,Psychiatry,17,12.0,5.0,2.0,70.59,11.76,0.153,38.0
+Denmark,Immunology / Inflammation,93,76.0,17.0,2.0,81.72,2.15,0.11,31.0
+Georgia,Other,106,88.0,18.0,3.0,83.02,2.83,0.132,26.0
+Hong Kong,Oncology,129,103.0,26.0,2.0,79.84,1.55,0.082,40.0
+Russia,Oncology,324,256.0,68.0,9.0,79.01,2.78,0.094,37.0
+Canada,Respiratory,173,137.0,36.0,8.0,79.19,4.62,0.165,24.0
+South Korea,Oncology,650,466.0,184.0,29.0,71.69,4.46,0.095,39.0
+Slovakia,Immunology / Inflammation,132,95.0,37.0,1.0,71.97,0.76,0.098,28.0
+Mexico,Cardiology,45,34.0,11.0,3.0,75.56,6.67,0.149,38.0
+Hungary,Other,541,422.0,119.0,10.0,78.0,1.85,0.117,27.0
+United Kingdom,Neurology,187,121.0,66.0,4.0,64.71,2.14,0.145,32.0
+Germany,Immunology / Inflammation,480,387.0,93.0,8.0,80.63,1.67,0.143,25.0
+United Kingdom,Oncology,708,493.0,215.0,43.0,69.63,6.07,0.089,42.0
+Canada,Other,1427,1088.0,339.0,71.0,76.24,4.98,0.151,28.0
+Sweden,Oncology,167,132.0,35.0,7.0,79.04,4.19,0.086,42.0
+Puerto Rico,Infectious Disease,79,69.0,10.0,6.0,87.34,7.59,0.335,18.0
+Spain,Other,1271,945.0,326.0,65.0,74.35,5.11,0.108,30.0
+Poland,Other,868,679.0,189.0,19.0,78.23,2.19,0.122,27.0
+France,Cardiology,137,97.0,40.0,9.0,70.8,6.57,0.189,32.0
+Finland,Cardiology,25,19.0,6.0,0.0,76.0,0.0,0.201,44.0
+Italy,Cardiology,117,92.0,25.0,7.0,78.63,5.98,0.185,31.0
+Romania,Other,181,153.0,28.0,5.0,84.53,2.76,0.107,32.0
+South Korea,Neurology,66,44.0,22.0,1.0,66.67,1.52,0.183,33.0
+Russia,Neurology,73,54.0,19.0,2.0,73.97,2.74,0.139,35.0
+Lebanon,Other,58,44.0,14.0,3.0,75.86,5.17,0.123,31.0
+Spain,Respiratory,132,100.0,32.0,2.0,75.76,1.52,0.141,25.0
+Philippines,Infectious Disease,55,49.0,6.0,1.0,89.09,1.82,0.72,18.0
+Netherlands,Infectious Disease,59,45.0,14.0,1.0,76.27,1.69,0.508,16.0
+Hungary,Respiratory,64,47.0,17.0,1.0,73.44,1.56,0.152,23.0
+India,Endocrinology / Metabolic,57,50.0,7.0,0.0,87.72,0.0,0.373,22.0
+Brazil,Infectious Disease,177,132.0,45.0,10.0,74.58,5.65,0.982,16.0
+Poland,Respiratory,100,74.0,26.0,3.0,74.0,3.0,0.149,23.0
+Sweden,Neurology,83,48.0,35.0,1.0,57.83,1.2,0.158,36.0
+Romania,Respiratory,23,19.0,4.0,0.0,82.61,0.0,0.174,28.0
+Vietnam,Other,55,48.0,7.0,2.0,87.27,3.64,1.052,28.0
+Moldova,Other,27,21.0,6.0,2.0,77.78,7.41,0.243,23.0
+New Zealand,Endocrinology / Metabolic,22,18.0,4.0,0.0,81.82,0.0,0.211,22.0
+Malaysia,Endocrinology / Metabolic,26,22.0,4.0,0.0,84.62,0.0,0.162,33.0
+Indonesia,Infectious Disease,29,26.0,3.0,1.0,89.66,3.45,7.841,8.0
+Serbia,Other,126,102.0,24.0,3.0,80.95,2.38,0.106,29.0
+Japan,Cardiology,82,71.0,11.0,0.0,86.59,0.0,0.334,21.5
+South Korea,Immunology / Inflammation,244,185.0,59.0,3.0,75.82,1.23,0.094,29.0
+Belgium,Cardiology,81,61.0,20.0,2.0,75.31,2.47,0.167,32.0
+Colombia,Other,120,92.0,28.0,4.0,76.67,3.33,0.123,36.0
+United Kingdom,Immunology / Inflammation,319,256.0,63.0,6.0,80.25,1.88,0.124,28.0
+United States,Cardiology,605,432.0,173.0,43.0,71.4,7.11,0.424,28.0
+Germany,Oncology,785,569.0,216.0,53.0,72.48,6.75,0.086,42.0
+Germany,Neurology,200,138.0,62.0,3.0,69.0,1.5,0.127,34.0
+Denmark,Oncology,242,183.0,59.0,11.0,75.62,4.55,0.096,39.0
+Russia,Immunology / Inflammation,276,220.0,56.0,5.0,79.71,1.81,0.112,28.5
+Hong Kong,Immunology / Inflammation,28,22.0,6.0,0.0,78.57,0.0,0.047,43.0
+Austria,Cardiology,71,50.0,21.0,3.0,70.42,4.23,0.15,35.0
+Slovakia,Neurology,38,28.0,10.0,1.0,73.68,2.63,0.108,38.0
+Greece,Cardiology,39,30.0,9.0,1.0,76.92,2.56,0.218,32.0
+Denmark,Neurology,51,33.0,18.0,2.0,64.71,3.92,0.11,34.0
+Sweden,Immunology / Inflammation,65,53.0,12.0,0.0,81.54,0.0,0.114,29.0
+Guatemala,Other,24,22.0,2.0,0.0,91.67,0.0,0.134,33.0
+Bulgaria,Endocrinology / Metabolic,45,35.0,10.0,0.0,77.78,0.0,0.28,21.0
+Tanzania,Other,15,12.0,3.0,0.0,80.0,0.0,10.889,32.0
+Taiwan,Cardiology,50,39.0,11.0,2.0,78.0,4.0,0.195,37.0
+China,Psychiatry,17,12.0,5.0,1.0,70.59,5.88,3.406,25.0
+Norway,Cardiology,20,13.0,7.0,3.0,65.0,15.0,0.345,22.5
+Kenya,Infectious Disease,48,44.0,4.0,0.0,91.67,0.0,3.635,26.5
+Slovakia,Oncology,46,36.0,10.0,2.0,78.26,4.35,0.095,35.5
+Colombia,Respiratory,19,13.0,6.0,0.0,68.42,0.0,0.215,26.0
+North Macedonia,Other,15,12.0,3.0,1.0,80.0,6.67,0.092,22.0
+South Africa,Other,179,147.0,32.0,1.0,82.12,0.56,0.139,31.0
+Italy,Oncology,845,591.0,254.0,58.0,69.94,6.86,0.084,40.0
+France,Neurology,197,132.0,65.0,3.0,67.01,1.52,0.141,34.0
+United States,Immunology / Inflammation,936,740.0,196.0,34.0,79.06,3.63,0.218,22.0
+Mexico,Neurology,52,32.0,20.0,2.0,61.54,3.85,0.096,35.5
+Japan,Immunology / Inflammation,249,202.0,47.0,2.0,81.12,0.8,0.125,25.0
+Austria,Immunology / Inflammation,111,81.0,30.0,2.0,72.97,1.8,0.07,31.0
+France,Oncology,1017,726.0,291.0,66.0,71.39,6.49,0.093,40.0
+United Kingdom,Cardiology,169,131.0,38.0,9.0,77.51,5.33,0.2,31.0
+Poland,Psychiatry,45,34.0,11.0,0.0,75.56,0.0,0.161,30.0
+Mexico,Oncology,155,125.0,30.0,3.0,80.65,1.94,0.088,40.0
+Taiwan,Immunology / Inflammation,160,119.0,41.0,4.0,74.38,2.5,0.096,30.0
+Thailand,Other,176,150.0,26.0,5.0,85.23,2.84,0.274,25.5
+Belgium,Immunology / Inflammation,211,162.0,49.0,5.0,76.78,2.37,0.081,30.5
+Italy,Neurology,196,128.0,68.0,6.0,65.31,3.06,0.121,32.0
+Hungary,Psychiatry,19,11.0,8.0,0.0,57.89,0.0,0.158,31.0
+South Korea,Cardiology,106,93.0,13.0,3.0,87.74,2.83,0.95,21.5
+Greece,Immunology / Inflammation,94,65.0,29.0,1.0,69.15,1.06,0.079,33.0
+Sweden,Cardiology,65,51.0,14.0,2.0,78.46,3.08,0.262,31.0
+Pakistan,Infectious Disease,28,27.0,1.0,0.0,96.43,0.0,9.0,12.0
+Belarus,Oncology,16,14.0,2.0,0.0,87.5,0.0,0.159,33.5
+Mali,Infectious Disease,16,16.0,0.0,0.0,100.0,0.0,16.242,15.5
+Zimbabwe,Infectious Disease,25,20.0,5.0,1.0,80.0,4.0,0.733,32.0
+South Africa,Respiratory,47,34.0,13.0,2.0,72.34,4.26,0.204,24.0
+Norway,Immunology / Inflammation,25,20.0,5.0,0.0,80.0,0.0,0.069,36.0
+Canada,Psychiatry,52,39.0,13.0,4.0,75.0,7.69,0.323,31.5
+Finland,Neurology,48,33.0,15.0,0.0,68.75,0.0,0.144,30.0
+Russia,Cardiology,69,60.0,9.0,0.0,86.96,0.0,0.223,37.0
+Finland,Oncology,105,75.0,30.0,6.0,71.43,5.71,0.096,41.0
+Spain,Psychiatry,34,24.0,10.0,0.0,70.59,0.0,0.135,35.5
+Turkey (Türkiye),Endocrinology / Metabolic,36,32.0,4.0,0.0,88.89,0.0,0.286,24.0
+Thailand,Respiratory,20,15.0,5.0,0.0,75.0,0.0,0.127,25.5
+United States,Oncology,3957,2237.0,1720.0,574.0,56.53,14.51,0.158,39.0
+Belgium,Oncology,525,373.0,152.0,22.0,71.05,4.19,0.084,40.0
+Mexico,Immunology / Inflammation,178,144.0,34.0,3.0,80.9,1.69,0.093,31.0
+Saudi Arabia,Other,57,51.0,6.0,2.0,89.47,3.51,1.319,23.0
+Germany,Cardiology,170,125.0,45.0,12.0,73.53,7.06,0.189,30.0
+Latvia,Other,97,76.0,21.0,2.0,78.35,2.06,0.181,25.0
+China,Other,1018,841.0,177.0,33.0,82.61,3.24,1.38,22.0
+Norway,Oncology,138,100.0,38.0,4.0,72.46,2.9,0.097,44.0
+Israel,Other,460,341.0,119.0,18.0,74.13,3.91,0.104,31.0
+Ukraine,Endocrinology / Metabolic,40,33.0,7.0,0.0,82.5,0.0,0.257,26.5
+Belgium,Neurology,116,70.0,46.0,4.0,60.34,3.45,0.128,31.5
+Italy,Immunology / Inflammation,250,191.0,59.0,6.0,76.4,2.4,0.079,31.0
+Argentina,Infectious Disease,94,72.0,22.0,6.0,76.6,6.38,0.506,17.0
+France,Immunology / Inflammation,268,208.0,60.0,8.0,77.61,2.99,0.093,30.0
+Switzerland,Other,310,228.0,82.0,23.0,73.55,7.42,0.148,32.0
+United States,Neurology,788,568.0,220.0,42.0,72.08,5.33,0.258,27.0
+Japan,Oncology,400,319.0,81.0,10.0,79.75,2.5,0.085,39.0
+Taiwan,Oncology,412,291.0,121.0,15.0,70.63,3.64,0.087,40.0
+Austria,Oncology,251,191.0,60.0,14.0,76.1,5.58,0.084,43.0
+Greece,Oncology,196,149.0,47.0,4.0,76.02,2.04,0.075,42.0
+Denmark,Cardiology,90,74.0,16.0,3.0,82.22,3.33,0.374,31.0
+Belarus,Immunology / Inflammation,33,27.0,6.0,0.0,81.82,0.0,0.062,34.0
+Norway,Neurology,26,19.0,7.0,1.0,73.08,3.85,0.113,43.0
+Czechia,Infectious Disease,38,29.0,9.0,1.0,76.32,2.63,0.197,18.0
+Portugal,Infectious Disease,24,14.0,10.0,2.0,58.33,8.33,0.199,24.5
+Peru,Infectious Disease,57,48.0,9.0,2.0,84.21,3.51,0.628,19.5
+Australia,Endocrinology / Metabolic,62,49.0,13.0,0.0,79.03,0.0,0.203,26.0
+China,Respiratory,72,54.0,18.0,4.0,75.0,5.56,0.237,29.0
+Lithuania,Other,94,78.0,16.0,2.0,82.98,2.13,0.128,30.0
+Taiwan,Neurology,49,34.0,15.0,1.0,69.39,2.04,0.153,40.0
+Serbia,Psychiatry,35,28.0,7.0,0.0,80.0,0.0,0.143,35.0
+Israel,Respiratory,59,44.0,15.0,2.0,74.58,3.39,0.116,29.0
+Switzerland,Respiratory,33,26.0,7.0,0.0,78.79,0.0,0.186,24.0
+Egypt,Endocrinology / Metabolic,22,21.0,1.0,1.0,95.45,4.55,5.0,13.5
+Finland,Immunology / Inflammation,38,28.0,10.0,0.0,73.68,0.0,0.165,28.5
+Japan,Neurology,120,84.0,36.0,0.0,70.0,0.0,0.148,30.5
+Austria,Neurology,41,28.0,13.0,2.0,68.29,4.88,0.127,38.0
+Slovakia,Cardiology,32,26.0,6.0,0.0,81.25,0.0,0.192,31.5
+Iraq,Other,16,14.0,2.0,0.0,87.5,0.0,12.5,8.5
+Greece,Neurology,27,17.0,10.0,2.0,62.96,7.41,0.093,48.0
+Slovenia,Oncology,19,15.0,4.0,1.0,78.95,5.26,0.09,50.0
+Romania,Infectious Disease,61,47.0,14.0,4.0,77.05,6.56,0.332,19.0
+Brazil,Other,449,359.0,90.0,19.0,79.96,4.23,0.16,28.0
+Netherlands,Other,666,503.0,163.0,26.0,75.53,3.9,0.115,31.0
+Indonesia,Other,61,60.0,1.0,1.0,98.36,1.64,8.4,9.0
+Ukraine,Cardiology,35,29.0,6.0,0.0,82.86,0.0,0.182,37.0
+Spain,Infectious Disease,279,213.0,66.0,13.0,76.34,4.66,0.445,18.0
+Puerto Rico,Other,188,149.0,39.0,5.0,79.26,2.66,0.17,26.0
+Canada,Infectious Disease,208,151.0,57.0,11.0,72.6,5.29,0.317,18.0
+Poland,Infectious Disease,101,79.0,22.0,2.0,78.22,1.98,0.38,18.0
+Germany,Endocrinology / Metabolic,152,133.0,19.0,1.0,87.5,0.66,0.364,21.0
+Netherlands,Respiratory,88,66.0,22.0,2.0,75.0,2.27,0.141,25.0
+Georgia,Infectious Disease,33,26.0,7.0,1.0,78.79,3.03,0.293,28.0
+Estonia,Neurology,27,19.0,8.0,1.0,70.37,3.7,0.101,38.0
+Slovakia,Endocrinology / Metabolic,51,46.0,5.0,0.0,90.2,0.0,0.311,20.0
+Panama,Other,29,26.0,3.0,0.0,89.66,0.0,0.941,18.0
+India,Immunology / Inflammation,68,49.0,19.0,2.0,72.06,2.94,0.127,32.5
+Malawi,Infectious Disease,29,25.0,4.0,1.0,86.21,3.45,1.412,29.0
+Vietnam,Infectious Disease,38,35.0,3.0,0.0,92.11,0.0,2.476,23.5
+Bulgaria,Oncology,94,71.0,23.0,1.0,75.53,1.06,0.079,38.5
+Chile,Immunology / Inflammation,74,61.0,13.0,1.0,82.43,1.35,0.105,30.0
+Croatia,Neurology,25,16.0,9.0,1.0,64.0,4.0,0.101,40.0
+Croatia,Oncology,34,26.0,8.0,1.0,76.47,2.94,0.068,36.0
+Malaysia,Immunology / Inflammation,47,39.0,8.0,0.0,82.98,0.0,0.085,31.0
+New Zealand,Immunology / Inflammation,66,49.0,17.0,0.0,74.24,0.0,0.101,28.5
+Australia,Cardiology,99,75.0,24.0,2.0,75.76,2.02,0.159,37.0
+Estonia,Oncology,33,27.0,6.0,0.0,81.82,0.0,0.076,44.0
+Brazil,Respiratory,49,32.0,17.0,2.0,65.31,4.08,0.104,28.0
+Singapore,Immunology / Inflammation,26,23.0,3.0,0.0,88.46,0.0,0.072,41.5
+Philippines,Other,73,57.0,16.0,3.0,78.08,4.11,0.194,28.0
+Egypt,Cardiology,32,32.0,0.0,0.0,100.0,0.0,7.569,16.5
+Bulgaria,Neurology,57,41.0,16.0,3.0,71.93,5.26,0.1,40.0
+Denmark,Endocrinology / Metabolic,55,46.0,9.0,0.0,83.64,0.0,0.311,25.0
+Moldova,Infectious Disease,20,13.0,7.0,0.0,65.0,0.0,0.449,18.5
+Hungary,Infectious Disease,59,44.0,15.0,3.0,74.58,5.08,0.257,19.0
+Chile,Oncology,134,101.0,33.0,1.0,75.37,0.75,0.091,41.5
+Russia,Endocrinology / Metabolic,85,77.0,8.0,0.0,90.59,0.0,0.298,21.0
+Bulgaria,Immunology / Inflammation,213,167.0,46.0,0.0,78.4,0.0,0.133,28.0
+Estonia,Immunology / Inflammation,81,69.0,12.0,0.0,85.19,0.0,0.175,25.0
+Singapore,Oncology,155,109.0,46.0,9.0,70.32,5.81,0.088,41.0
+United Kingdom,Endocrinology / Metabolic,115,98.0,17.0,1.0,85.22,0.87,0.228,26.0
+South Korea,Endocrinology / Metabolic,74,63.0,11.0,0.0,85.14,0.0,0.502,21.5
+Colombia,Infectious Disease,56,41.0,15.0,3.0,73.21,5.36,0.628,18.0
+India,Neurology,18,13.0,5.0,0.0,72.22,0.0,0.106,39.5
+Czechia,Psychiatry,17,12.0,5.0,0.0,70.59,0.0,0.14,35.0
+New Zealand,Oncology,84,65.0,19.0,1.0,77.38,1.19,0.085,45.0
+Chile,Neurology,19,9.0,10.0,1.0,47.37,5.26,0.108,31.0
+Turkey (Türkiye),Cardiology,31,24.0,7.0,1.0,77.42,3.23,0.103,44.0
+Sweden,Endocrinology / Metabolic,58,48.0,10.0,2.0,82.76,3.45,0.327,25.5
+Croatia,Immunology / Inflammation,69,49.0,20.0,0.0,71.01,0.0,0.06,35.0
+Tanzania,Infectious Disease,27,25.0,2.0,0.0,92.59,0.0,3.002,35.0
+Malaysia,Oncology,55,38.0,17.0,3.0,69.09,5.45,0.088,39.0
+India,Oncology,55,42.0,13.0,2.0,76.36,3.64,0.096,35.0
+Kenya,Other,29,20.0,9.0,1.0,68.97,3.45,0.632,32.0
+Hong Kong,Endocrinology / Metabolic,16,15.0,1.0,0.0,93.75,0.0,0.571,21.0
+Costa Rica,Oncology,17,15.0,2.0,0.0,88.24,0.0,0.095,41.0
+Botswana,Infectious Disease,16,15.0,1.0,0.0,93.75,0.0,0.456,29.5
+Hungary,Immunology / Inflammation,317,259.0,58.0,2.0,81.7,0.63,0.123,27.0
+Germany,Other,1352,1033.0,319.0,61.0,76.41,4.51,0.126,30.0
+Slovakia,Other,158,122.0,36.0,3.0,77.22,1.9,0.173,25.5
+Canada,Immunology / Inflammation,440,357.0,83.0,10.0,81.14,2.27,0.178,23.0
+United States,Psychiatry,499,397.0,102.0,24.0,79.56,4.81,0.857,26.0
+China,Cardiology,132,110.0,22.0,4.0,83.33,3.03,0.835,27.5
+Poland,Immunology / Inflammation,515,418.0,97.0,6.0,81.17,1.17,0.137,24.0
+Spain,Immunology / Inflammation,349,273.0,76.0,8.0,78.22,2.29,0.1,28.0
+Serbia,Oncology,60,48.0,12.0,1.0,80.0,1.67,0.08,36.5
+Singapore,Infectious Disease,50,41.0,9.0,3.0,82.0,6.0,0.754,15.0
+Colombia,Oncology,58,46.0,12.0,1.0,79.31,1.72,0.086,47.0
+Denmark,Other,437,341.0,96.0,14.0,78.03,3.2,0.179,27.0
+Netherlands,Endocrinology / Metabolic,57,49.0,8.0,1.0,85.96,1.75,0.291,26.0
+Moldova,Immunology / Inflammation,33,25.0,8.0,0.0,75.76,0.0,0.193,24.0
+Brazil,Endocrinology / Metabolic,50,42.0,8.0,0.0,84.0,0.0,0.311,25.5
+India,Infectious Disease,75,59.0,16.0,5.0,78.67,6.67,1.369,16.0
+Switzerland,Cardiology,48,36.0,12.0,1.0,75.0,2.08,0.279,38.0
+Chile,Infectious Disease,47,36.0,11.0,1.0,76.6,2.13,0.557,18.0
+New Zealand,Infectious Disease,70,60.0,10.0,1.0,85.71,1.43,0.225,19.5
+Denmark,Respiratory,64,53.0,11.0,2.0,82.81,3.13,0.121,26.0
+Puerto Rico,Endocrinology / Metabolic,84,74.0,10.0,1.0,88.1,1.19,0.336,20.0
+Serbia,Neurology,33,24.0,9.0,0.0,72.73,0.0,0.146,35.0
+Lithuania,Cardiology,21,16.0,5.0,0.0,76.19,0.0,0.182,44.0
+Romania,Immunology / Inflammation,134,100.0,34.0,1.0,74.63,0.75,0.086,32.0
+Germany,Respiratory,174,133.0,41.0,4.0,76.44,2.3,0.16,24.5
+Malaysia,Infectious Disease,42,34.0,8.0,2.0,80.95,4.76,0.218,23.0
+Vietnam,Immunology / Inflammation,16,13.0,3.0,0.0,81.25,0.0,0.149,29.0
+Israel,Cardiology,68,45.0,23.0,0.0,66.18,0.0,0.123,36.5
+Georgia,Immunology / Inflammation,76,59.0,17.0,1.0,77.63,1.32,0.1,25.0
+Uganda,Infectious Disease,67,60.0,7.0,0.0,89.55,0.0,1.437,33.0
+Japan,Psychiatry,24,15.0,9.0,2.0,62.5,8.33,0.123,33.5
+Slovakia,Respiratory,17,13.0,4.0,0.0,76.47,0.0,0.101,30.0
+Latvia,Cardiology,19,14.0,5.0,0.0,73.68,0.0,0.207,27.0
+Canada,Endocrinology / Metabolic,186,161.0,25.0,3.0,86.56,1.61,0.356,22.0
+Puerto Rico,Immunology / Inflammation,71,56.0,15.0,1.0,78.87,1.41,0.136,28.0
+India,Other,230,186.0,44.0,6.0,80.87,2.61,0.207,28.0
+Poland,Endocrinology / Metabolic,109,94.0,15.0,0.0,86.24,0.0,0.276,22.0
+Spain,Endocrinology / Metabolic,115,98.0,17.0,0.0,85.22,0.0,0.278,22.0
+Malaysia,Other,146,116.0,30.0,4.0,79.45,2.74,0.104,29.0
+New Zealand,Other,215,171.0,44.0,4.0,79.53,1.86,0.107,30.0
+Costa Rica,Other,17,13.0,4.0,1.0,76.47,5.88,0.197,22.0
+Portugal,Cardiology,44,30.0,14.0,0.0,68.18,0.0,0.161,38.5
+Brazil,Immunology / Inflammation,85,67.0,18.0,2.0,78.82,2.35,0.086,34.0
+Czechia,Cardiology,90,68.0,22.0,4.0,75.56,4.44,0.167,34.0
+Netherlands,Immunology / Inflammation,171,130.0,41.0,3.0,76.02,1.75,0.083,28.0
+Slovakia,Infectious Disease,16,10.0,6.0,2.0,62.5,12.5,0.279,22.0
+Singapore,Other,138,105.0,33.0,7.0,76.09,5.07,0.133,34.0
+New Zealand,Respiratory,45,34.0,11.0,2.0,75.56,4.44,0.162,25.0
+Germany,Infectious Disease,188,144.0,44.0,8.0,76.6,4.26,0.333,18.0
+Oman,Other,19,13.0,6.0,1.0,68.42,5.26,0.13,36.0
+Philippines,Immunology / Inflammation,37,26.0,11.0,0.0,70.27,0.0,0.099,32.0
+India,Respiratory,28,24.0,4.0,1.0,85.71,3.57,0.269,32.5
+Malaysia,Respiratory,15,11.0,4.0,0.0,73.33,0.0,0.063,26.0
+Uganda,Other,27,21.0,6.0,0.0,77.78,0.0,2.708,31.0
+Chile,Other,111,90.0,21.0,5.0,81.08,4.5,0.117,36.0
+Romania,Endocrinology / Metabolic,41,37.0,4.0,0.0,90.24,0.0,0.356,23.0
+Argentina,Cardiology,57,40.0,17.0,1.0,70.18,1.75,0.123,37.0
+Hungary,Endocrinology / Metabolic,84,69.0,15.0,0.0,82.14,0.0,0.301,20.0
+Denmark,Infectious Disease,47,35.0,12.0,3.0,74.47,6.38,0.812,14.0
+Chile,Respiratory,42,32.0,10.0,1.0,76.19,2.38,0.141,29.0
+Czechia,Oncology,278,203.0,75.0,11.0,73.02,3.96,0.08,40.0
+United States,Infectious Disease,986,708.0,278.0,97.0,71.81,9.84,0.824,16.0
+Belgium,Infectious Disease,123,99.0,24.0,6.0,80.49,4.88,0.292,19.0
+Peru,Oncology,55,41.0,14.0,1.0,74.55,1.82,0.085,39.0
+Turkey (Türkiye),Other,360,293.0,67.0,11.0,81.39,3.06,0.097,33.0
+Japan,Infectious Disease,94,80.0,14.0,2.0,85.11,2.13,0.557,15.0
+Portugal,Oncology,132,90.0,42.0,6.0,68.18,4.55,0.072,40.5
+Argentina,Oncology,166,124.0,42.0,1.0,74.7,0.6,0.085,42.0
+Taiwan,Infectious Disease,88,75.0,13.0,1.0,85.23,1.14,0.278,19.0
+Argentina,Neurology,34,17.0,17.0,1.0,50.0,2.94,0.096,33.0
+Czechia,Neurology,99,75.0,24.0,3.0,75.76,3.03,0.169,31.0
+Greece,Infectious Disease,58,42.0,16.0,6.0,72.41,10.34,0.253,25.0
+Bosnia and Herzegovina,Immunology / Inflammation,34,24.0,10.0,0.0,70.59,0.0,0.05,33.0
+Portugal,Neurology,48,28.0,20.0,2.0,58.33,4.17,0.099,44.5
+South Africa,Endocrinology / Metabolic,39,32.0,7.0,0.0,82.05,0.0,0.311,22.0
+Turkey (Türkiye),Respiratory,36,24.0,12.0,0.0,66.67,0.0,0.106,25.0
+Austria,Infectious Disease,30,17.0,13.0,2.0,56.67,6.67,0.264,19.5
+Thailand,Endocrinology / Metabolic,16,12.0,4.0,0.0,75.0,0.0,0.223,33.0
